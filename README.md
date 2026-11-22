@@ -6,7 +6,7 @@ Live site: https://addisontech.github.io
 
 ## About
 
-Built to showcase real shipped projects, technical credentials, and the dual-track work I do across industrial controls engineering and AI/ML software development. The site is the front door to my work as I move from mechatronics and controls into AI/ML engineering roles.
+Built to showcase real shipped projects, technical credentials, and the dual-track work I do across industrial controls engineering and AI/ML software development. The site is the front door to both sides of that work: controls engineering on real building and plant systems, and the applied AI and data tools I build alongside it.
 
 ## What's on the site
 
