@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Addison Smith - Controls Application Engineer working on BMS and SCADA systems for data centers and industrial plants, and the software around them.">
+    <meta name="description" content="Addison Smith - Controls Application Engineer working on BMS and SCADA for data centers and industrial plants, and building the applied AI and OT data tools around them.">
     <meta name="keywords" content="Addison Smith, controls engineering, BMS, SCADA, Niagara N4, Ignition, PLC, Python, AI, machine learning">
     <meta name="author" content="Addison Smith">
     <link rel="canonical" href="https://addisontech.github.io/">
@@ -12,13 +12,13 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://addisontech.github.io">
     <meta property="og:title" content="Addison Smith - Portfolio">
-    <meta property="og:description" content="Controls Application Engineer working on BMS and SCADA systems for data centers and industrial plants, and the software around them.">
+    <meta property="og:description" content="Controls Application Engineer working on BMS and SCADA for data centers and industrial plants, and building the applied AI and OT data tools around them.">
     <meta property="og:image" content="https://addisontech.github.io/og-image.png">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Addison Smith - Portfolio">
-    <meta name="twitter:description" content="Controls Application Engineer working on BMS and SCADA systems for data centers and industrial plants, and the software around them.">
+    <meta name="twitter:description" content="Controls Application Engineer working on BMS and SCADA for data centers and industrial plants, and building the applied AI and OT data tools around them.">
     <meta name="twitter:image" content="https://addisontech.github.io/og-image.png">
 
     <title>Addison Smith | Portfolio</title>
@@ -195,11 +195,11 @@
         <div class="hero-content">
             <h1 class="hero-name">Addison <span class="gradient-text">Smith</span></h1>
 
-            <p class="hero-title" id="typedText"><span class="cursor"></span></p>
+            <p class="hero-title">Controls Engineering &middot; Applied AI &middot; OT Data</p>
 
             <p class="hero-bio">
-                Controls Application Engineer at Mantis Innovation, working on BMS and SCADA
-                systems for data centers and industrial plants, and the software around them.
+                Controls Application Engineer at Mantis Innovation. I work on BMS and SCADA for data
+                centers and industrial plants, and build the applied AI and OT data tools around them.
             </p>
 
             <div class="hero-cta">
@@ -647,6 +647,36 @@
                     </div>
                 </div>
 
+                <div class="project-card project-featured" data-aos="fade-up">
+                    <div class="project-card-inner">
+                        <div class="project-meta">
+                            <i class="fas fa-clipboard-check project-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/AddisonTech/controls_submittal_review_agent" target="_blank" rel="noopener noreferrer" aria-label="Controls Submittal Review Agent GitHub repository" class="btn-ghost">
+                                    <i class="fab fa-github"></i> Repo
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Controls Submittal Review Agent</h3>
+                        <p class="project-desc">
+                            A controls submittal goes in: the drawing set, the points list, and the sequence of operation.
+                            The agent lines the three up against each other, runs five plain-code rule checks, and has a small
+                            local model sort each suspected finding into a real error, a drafting convention, or unresolved.
+                            What comes out is a set of draft review comments with the evidence behind each one. It never
+                            approves or rejects a submittal, never changes a source file, and runs on one PC with nothing
+                            leaving the machine.
+                        </p>
+                        <p class="project-outcome">20 of 20 seeded errors caught on the development sets and 5 of 5 on a pre-registered holdout, with no wrong comments. Rules alone caught the same errors but issued 7 wrong comments; the model step is what removes them. All sets are synthetic, so real submittal packages are still unproven.</p>
+                        <div class="project-tags">
+                            <span class="tag tag-accent">Python</span>
+                            <span class="tag tag-accent">LangGraph</span>
+                            <span class="tag tag-accent">Ollama</span>
+                            <span class="tag tag-accent">Local LLM</span>
+                            <span class="tag tag-accent">Submittal Review</span>
+                        </div>
+                    </div>
+                </div>
+
             </div>
 
             <!-- Professional Work -->
@@ -879,6 +909,79 @@
                             <span class="tag">Modbus TCP</span>
                             <span class="tag tag-accent">REST API</span>
                         </div>
+                        <div class="project-repos">
+                            <span class="project-repos-label">Repos</span>
+                            <a href="https://github.com/AddisonTech/ModBridge" target="_blank" rel="noopener noreferrer" class="project-repo-link">
+                                <i class="fab fa-github"></i> ModBridge (Rust)
+                            </a>
+                            <a href="https://github.com/AddisonTech/ModBridge_py" target="_blank" rel="noopener noreferrer" class="project-repo-link">
+                                <i class="fab fa-github"></i> ModBridge_py (Python)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card-inner">
+                        <div class="project-meta">
+                            <i class="fas fa-database project-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/AddisonTech/ot-stack" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">OT Data Plane</h3>
+                        <p class="project-desc">A set of small services that move plant and building data from the field to the people and AI agents that need it. Iris bridges MQTT and Sparkplug topics to REST and MCP, Clio is a zero-infrastructure SQLite historian, Hermes bridges OPC-UA to REST and MCP, and Mnemosyne hashes every Modbus poll into a tamper-evident chain. ot-stack runs the broker, Iris, and Clio together with one Docker Compose command.</p>
+                        <p class="project-outcome">Publish one MQTT reading and query it back from the historian a moment later, with no database to stand up.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Rust</span>
+                            <span class="tag">MQTT</span>
+                            <span class="tag">Sparkplug B</span>
+                            <span class="tag">OPC-UA</span>
+                            <span class="tag">MCP</span>
+                            <span class="tag">Docker Compose</span>
+                        </div>
+                        <div class="project-repos">
+                            <span class="project-repos-label">Repos</span>
+                            <a href="https://github.com/AddisonTech/ot-stack" target="_blank" rel="noopener noreferrer" class="project-repo-link">
+                                <i class="fab fa-github"></i> ot-stack
+                            </a>
+                            <a href="https://github.com/AddisonTech/Iris" target="_blank" rel="noopener noreferrer" class="project-repo-link">
+                                <i class="fab fa-github"></i> Iris
+                            </a>
+                            <a href="https://github.com/AddisonTech/Clio" target="_blank" rel="noopener noreferrer" class="project-repo-link">
+                                <i class="fab fa-github"></i> Clio
+                            </a>
+                            <a href="https://github.com/AddisonTech/Hermes" target="_blank" rel="noopener noreferrer" class="project-repo-link">
+                                <i class="fab fa-github"></i> Hermes
+                            </a>
+                            <a href="https://github.com/AddisonTech/Mnemosyne" target="_blank" rel="noopener noreferrer" class="project-repo-link">
+                                <i class="fab fa-github"></i> Mnemosyne
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="project-card-inner">
+                        <div class="project-meta">
+                            <i class="fas fa-server project-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/AddisonTech/Niagara_MCP" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Niagara_MCP</h3>
+                        <p class="project-desc">An MCP server that gives AI agents access to Tridium Niagara stations: points, BQL queries, alarms, and history. Imported from <a href="https://github.com/mefodiytr/niagaramcp" target="_blank" rel="noopener noreferrer">mefodiytr/niagaramcp</a>. I made it build standalone for Niagara 4.14 and 4.15 and fixed its alarm tools on the file-based alarm database.</p>
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Niagara 4</span>
+                            <span class="tag">MCP</span>
+                            <span class="tag">BMS</span>
+                        </div>
                     </div>
                 </div>
 
@@ -930,10 +1033,18 @@
                     <div class="project-card-inner">
                         <div class="project-meta">
                             <i class="fas fa-stopwatch project-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/AddisonTech/Easymoose-racing-software" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
                         </div>
                         <h3 class="project-title">RFID Race Timing System</h3>
-                        <p class="project-desc">UHF RFID timing for road races: Impinj R420 reader, LMR-400 antenna runs, and bib tag pairing for finish line results.</p>
+                        <p class="project-desc">UHF RFID chip timing for road races, built for my wife's running company. One Raspberry Pi and an Impinj R420 reader with antennas at the start and finish lines, no internet needed. Every raw tag read is written to disk before anything interprets it, so results can always be rebuilt from the read log.</p>
+                        <p class="project-outcome">First live race: 18,344 tag reads, 143 finishers, and results posted the same morning.</p>
                         <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Raspberry Pi</span>
                             <span class="tag">UHF RFID</span>
                             <span class="tag">Impinj R420</span>
                             <span class="tag">LMR-400</span>
@@ -946,9 +1057,34 @@
             <details style="margin-top: 3rem;">
                 <summary style="cursor: pointer; list-style: none; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem 0; border-top: 1px solid rgba(255,255,255,0.06); outline: none;">
                     <span class="section-label" style="opacity: 0.4; pointer-events: none;">Other Projects</span>
-                    <span style="font-size: 0.7rem; font-family: 'JetBrains Mono', monospace; color: var(--text-2);">(2)</span>
+                    <span style="font-size: 0.7rem; font-family: 'JetBrains Mono', monospace; color: var(--text-2);">(3)</span>
                 </summary>
                 <div class="projects-grid" style="margin-top: 1.5rem; opacity: 0.5;">
+
+                    <div class="project-card" data-aos="fade-up">
+                        <div class="project-card-inner">
+                            <div class="project-meta">
+                                <i class="fas fa-chart-line project-icon"></i>
+                                <div class="project-links">
+                                    <a href="https://github.com/AddisonTech/Stoa" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://addisontech.github.io/Stoa/" target="_blank" rel="noopener noreferrer" aria-label="Report" class="btn btn-primary btn-sm project-demo-btn">
+                                        <i class="fas fa-external-link-alt"></i> Report
+                                    </a>
+                                </div>
+                            </div>
+                            <h3 class="project-title">Stoa</h3>
+                            <p class="project-desc">A daily stock trading system that has to beat just holding SPY, on risk, before it touches real money. A plain statistical model ranks the watchlist and a rule-based risk engine has the final word on sizing and stops. It runs on paper from GitHub Actions.</p>
+                            <p class="project-outcome">Every trial is pre-registered and validated walk-forward, and every result is published, failures included.</p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Machine Learning</span>
+                                <span class="tag">Backtesting</span>
+                                <span class="tag">GitHub Actions</span>
+                            </div>
+                        </div>
+                    </div>
 
                     <div class="project-card" data-aos="fade-up">
                         <div class="project-card-inner">
@@ -1348,21 +1484,21 @@
                     <span class="blog-post-read">Read <i class="fas fa-arrow-right"></i></span>
                 </div>
             </a>
+            <a href="https://addisonsmithdev.wordpress.com/2026/07/19/a-week-in-the-life-between-wires-and-model-weights/" target="_blank" rel="noopener noreferrer" class="blog-post-card">
+                <div class="blog-post-tag blog-tag-eng">Engineering</div>
+                <h3 class="blog-post-title">A Week in the Life Between Wires and Model Weights</h3>
+                <p class="blog-post-excerpt">Terminal blocks and continuity checks one day, models and code the next. A week of working both sides.</p>
+                <div class="blog-post-footer">
+                    <span class="blog-post-date">Jul 2026</span>
+                    <span class="blog-post-read">Read <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
             <a href="https://addisonsmithdev.wordpress.com/2026/05/12/because-i-saw-it/" target="_blank" rel="noopener noreferrer" class="blog-post-card">
                 <div class="blog-post-tag blog-tag-proj">Personal</div>
                 <h3 class="blog-post-title">Because I Saw It</h3>
                 <p class="blog-post-excerpt">On recognizing the right opportunity when it appears, and what it takes to actually act on it.</p>
                 <div class="blog-post-footer">
                     <span class="blog-post-date">May 2026</span>
-                    <span class="blog-post-read">Read <i class="fas fa-arrow-right"></i></span>
-                </div>
-            </a>
-            <a href="https://addisonsmithdev.wordpress.com/2026/04/12/from-story-to-systems-breaking-down-my-portfolio-and-power-dashboard/" target="_blank" rel="noopener noreferrer" class="blog-post-card">
-                <div class="blog-post-tag blog-tag-ai">Technical</div>
-                <h3 class="blog-post-title">From Story to Systems: Breaking Down My Portfolio and Power Dashboard</h3>
-                <p class="blog-post-excerpt">A technical breakdown of two projects. No fluff. Just how they work.</p>
-                <div class="blog-post-footer">
-                    <span class="blog-post-date">Apr 2026</span>
                     <span class="blog-post-read">Read <i class="fas fa-arrow-right"></i></span>
                 </div>
             </a>

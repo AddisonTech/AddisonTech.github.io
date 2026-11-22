@@ -68,51 +68,6 @@ const sectionObserver = new IntersectionObserver((entries) => {
 sections.forEach(s => sectionObserver.observe(s));
 
 /* ============================================================
-   Typewriter - hero subtitle
-   ============================================================ */
-const PHRASES = [
-    'Controls Application Engineer',
-    'Software Developer',
-    'AI/ML Engineer in Progress',
-    'Mechatronics → Machine Learning',
-];
-
-let phraseIdx = 0;
-let charIdx   = 0;
-let deleting  = false;
-const typedEl = document.getElementById('typedText');
-
-function typeStep() {
-    const phrase = PHRASES[phraseIdx];
-
-    if (deleting) {
-        charIdx--;
-    } else {
-        charIdx++;
-    }
-
-    // Rebuild inner: text + permanent cursor span
-    const text = phrase.substring(0, charIdx);
-    typedEl.innerHTML = text + '<span class="cursor" aria-hidden="true"></span>';
-
-    let delay = deleting ? 38 : 68;
-
-    if (!deleting && charIdx === phrase.length) {
-        delay    = 2200;
-        deleting = true;
-    } else if (deleting && charIdx === 0) {
-        deleting  = false;
-        phraseIdx = (phraseIdx + 1) % PHRASES.length;
-        delay     = 320;
-    }
-
-    setTimeout(typeStep, delay);
-}
-
-// Small initial delay so the page has settled
-setTimeout(typeStep, 600);
-
-/* ============================================================
    Back to Top Button
    ============================================================ */
 const backToTop = document.getElementById('back-to-top');
