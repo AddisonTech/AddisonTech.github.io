@@ -68,6 +68,66 @@ const sectionObserver = new IntersectionObserver((entries) => {
 sections.forEach(s => sectionObserver.observe(s));
 
 /* ============================================================
+   Typewriter - hero subtitle
+   ============================================================ */
+const PHRASES = [
+    'Controls Engineering',
+    'Applied AI',
+    'OT Data',
+    'Mechatronics → Machine Learning',
+];
+const STATIC_TITLE = 'Controls Engineering · Applied AI · OT Data';
+
+let phraseIdx = 0;
+let charIdx   = 0;
+let deleting  = false;
+const typedEl = document.getElementById('typedText');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function renderTyped(text) {
+    // Rebuild inner: text + permanent cursor span
+    typedEl.textContent = text;
+    const cursor = document.createElement('span');
+    cursor.className = 'cursor';
+    cursor.setAttribute('aria-hidden', 'true');
+    typedEl.appendChild(cursor);
+}
+
+function typeStep() {
+    const phrase = PHRASES[phraseIdx];
+
+    if (deleting) {
+        charIdx--;
+    } else {
+        charIdx++;
+    }
+
+    renderTyped(phrase.substring(0, charIdx));
+
+    let delay = deleting ? 38 : 68;
+
+    if (!deleting && charIdx === phrase.length) {
+        delay    = 2200;
+        deleting = true;
+    } else if (deleting && charIdx === 0) {
+        deleting  = false;
+        phraseIdx = (phraseIdx + 1) % PHRASES.length;
+        delay     = 320;
+    }
+
+    setTimeout(typeStep, delay);
+}
+
+if (typedEl) {
+    if (reduceMotion) {
+        renderTyped(STATIC_TITLE);
+    } else {
+        // Small initial delay so the page has settled
+        setTimeout(typeStep, 600);
+    }
+}
+
+/* ============================================================
    Back to Top Button
    ============================================================ */
 const backToTop = document.getElementById('back-to-top');

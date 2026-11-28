@@ -2272,4 +2272,10 @@ h1, h2, h3, h4 {
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
+
+    /* Keep the hero cursor blinking; the typing itself is skipped in script.js */
+    .hero-title .cursor {
+        animation-duration: 0.85s !important;
+        animation-iteration-count: infinite !important;
+    }
 }
