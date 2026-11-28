@@ -76,7 +76,8 @@ const PHRASES = [
     'OT Data',
     'Mechatronics → Machine Learning',
 ];
-const STATIC_TITLE = 'Controls Engineering · Applied AI · OT Data';
+// Non-breaking space before each dot so a wrap never starts a line with one
+const STATIC_TITLE = 'Controls Engineering · Applied AI · OT Data';
 
 let phraseIdx = 0;
 let charIdx   = 0;
