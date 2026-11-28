@@ -85,13 +85,27 @@ let deleting  = false;
 const typedEl = document.getElementById('typedText');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-function renderTyped(text) {
-    // Rebuild inner: text + permanent cursor span
-    typedEl.textContent = text;
+function makeCursor() {
     const cursor = document.createElement('span');
     cursor.className = 'cursor';
     cursor.setAttribute('aria-hidden', 'true');
-    typedEl.appendChild(cursor);
+    return cursor;
+}
+
+function renderTyped(text) {
+    // Rebuild inner: text + permanent cursor span
+    typedEl.textContent = text;
+    typedEl.appendChild(makeCursor());
+}
+
+function renderStatic() {
+    // One inline line so the cursor follows the last word if the text wraps
+    const line = document.createElement('span');
+    line.textContent = STATIC_TITLE;
+    const cursor = makeCursor();
+    cursor.style.marginLeft = '2px';
+    line.appendChild(cursor);
+    typedEl.replaceChildren(line);
 }
 
 function typeStep() {
@@ -121,7 +135,7 @@ function typeStep() {
 
 if (typedEl) {
     if (reduceMotion) {
-        renderTyped(STATIC_TITLE);
+        renderStatic();
     } else {
         // Small initial delay so the page has settled
         setTimeout(typeStep, 600);
