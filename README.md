@@ -1,6 +1,6 @@
 # Addison Smith - Personal Portfolio
 
-Personal portfolio site for Addison Smith, Controls Application Engineer at Mantis Innovation working on BMS and SCADA for data centers and industrial plants, and building the applied AI and OT data tools around them. Currently pursuing a BS in Information Technology with an AI/ML concentration at ECPI University.
+Personal portfolio site for Addison Smith, Controls Manager at STACK Infrastructure with a background in data center BMS and EPMS, who also builds applied AI and OT data tools for controls. Currently pursuing a BS in Information Technology with an AI/ML concentration at ECPI University.
 
 Live site: https://addisontech.github.io
 
@@ -12,7 +12,7 @@ Built to showcase real shipped projects, technical credentials, and the dual-tra
 
 - Featured projects: the BMS Alarm Triage Agent and the Controls Submittal Review Agent, then professional tooling, Hyperbolic, Smith_Agentic, the OT data plane (ot-stack, Iris, Clio, Hermes, Mnemosyne), ModBridge, Power Dashboard, and the RFID race timing system, with case studies and interactive demos for several of them
 - Certifications from Inductive Automation (Ignition Gold and Core), NVIDIA Deep Learning Institute, Anthropic, freeCodeCamp, and Coursera, plus Mordor Intelligence expert panel recognition
-- Work and education timeline covering Mantis Innovation, prior roles at Daedalus Industrial, Vertiv, and AIRSYS, and current studies at ECPI
+- Work and education timeline covering STACK Infrastructure, prior roles at Mantis Innovation, Daedalus Industrial, Vertiv, and AIRSYS, and current studies at ECPI
 - Blog with technical, engineering, and personal writing
 - Contact section linking phone, email, LinkedIn, and GitHub
 

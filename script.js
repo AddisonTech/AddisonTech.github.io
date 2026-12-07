@@ -71,13 +71,14 @@ sections.forEach(s => sectionObserver.observe(s));
    Typewriter - hero subtitle
    ============================================================ */
 const PHRASES = [
-    'Controls Engineering',
+    'Controls Manager',
+    'Data Center BMS & EPMS',
+    'Ignition Gold',
     'Applied AI',
-    'OT Data',
     'Mechatronics → Machine Learning',
 ];
 // Non-breaking space before each dot so a wrap never starts a line with one
-const STATIC_TITLE = 'Controls Engineering · Applied AI · OT Data';
+const STATIC_TITLE = 'Controls Manager · Data Center BMS & EPMS · Ignition Gold · Applied AI';
 
 let phraseIdx = 0;
 let charIdx   = 0;
