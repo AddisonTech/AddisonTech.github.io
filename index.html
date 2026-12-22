@@ -681,7 +681,7 @@
                         <h3 class="project-title">Controls Submittal Review Agent</h3>
                         <p class="project-desc">
                             Checks a controls submittal against its specification and drafts review comments with the
-                            evidence behind each one. Rules find every difference, a model judges each one, and code
+                            evidence behind each one. Rules identify discrepancies, a model judges each one, and code
                             checks every quote word for word. It never approves or rejects a submittal.
                         </p>
                         <p class="project-outcome">28 of 29 planted errors caught with no wrong comments on a sealed synthetic spec compliance holdout, with Claude Sonnet as the engine. Sonnet was the only engine to pass both splits. Haiku passed the holdout but failed dev, and the local model and rules alone failed. Every package is synthetic, so real submittals are still unproven.</p>
@@ -780,7 +780,7 @@
                         </div>
                         <h3 class="project-title">Hyperbolic</h3>
                         <p class="project-desc">Claude makes the hourly supervisory calls for a simulated district in CityLearn, and a deterministic safety envelope checks every move before it reaches a building. Simulator only.</p>
-                        <p class="project-outcome">Sealed holdout, scored once by CityLearn's own KPIs on buildings and months nothing was tuned on: cost down 7.7%, emissions down 4.6%, peak down 11.0%, and uncomfortable occupied time cut from 12.9% to 2.8% against the no control baseline. The model matched its scripted strategy without beating it, and on a second data hall testbed a model running blind lost to a fixed setpoint.</p>
+                        <p class="project-outcome">Sealed holdout across three previously unseen buildings over three summer months, scored once using CityLearn's native KPIs: cost down 7.7%, emissions down 4.6%, peak down 11.0%, and uncomfortable occupied time cut from 12.9% to 2.8% against the no control baseline. The model matched its scripted strategy without beating it, and on a second data hall testbed a model running blind lost to a fixed setpoint.</p>
                         <div class="project-tags">
                             <span class="tag tag-accent">Python</span>
                             <span class="tag tag-accent">CityLearn</span>
