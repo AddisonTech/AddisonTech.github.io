@@ -541,12 +541,8 @@
                                 </div>
                                 <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
                                     <span class="gpa-badge" style="margin-bottom:0;"><i class="fas fa-star"></i> 4.0 GPA</span>
-                                    <span class="gpa-badge" style="margin-bottom:0;"><i class="fas fa-graduation-cap"></i> 85 / 120 Credits</span>
-                                    <a href="assets/docs/UnofficialTranscript.pdf" target="_blank" rel="noopener noreferrer" class="cert-verify" style="margin-top:0;">
-                                        <i class="fas fa-external-link-alt"></i> Transcript
-                                    </a>
                                 </div>
-                                <p>Bachelor of Science in Information Technology with a concentration in AI/ML and Data Analytics. Eighty-five of one hundred twenty credits earned at a 4.0, on track for February 2027 completion.</p>
+                                <p>Bachelor of Science in Information Technology with a concentration in AI/ML and Data Analytics. 4.0 GPA, on track for February 2027 completion.</p>
                                 <div class="coursework-groups">
                                     <div class="coursework-group">
                                         <span class="coursework-group-label">Current Term</span>
@@ -673,17 +669,19 @@
                         <h3 class="project-title">Controls Submittal Review Agent</h3>
                         <p class="project-desc">
                             A controls submittal goes in: the drawing set, the points list, and the sequence of operation.
-                            The agent lines the three up against each other, runs five plain-code rule checks, and has a small
-                            local model sort each suspected finding into a real error, a drafting convention, or unresolved.
-                            What comes out is a set of draft review comments with the evidence behind each one. It never
-                            approves or rejects a submittal, never changes a source file, and runs on one PC with nothing
-                            leaving the machine.
+                            Version 1 lines the three up against each other with five plain code rules. Version 2 checks the
+                            submittal against the specification: six table rules find every difference, a model judges each
+                            one, and code checks every quote word for word. What comes out is a set of draft review comments
+                            with the evidence behind each one. It never approves or rejects a submittal and never changes a
+                            source file. The default engine runs on one PC with nothing leaving the machine, and Claude is an
+                            optional engine behind a flag.
                         </p>
-                        <p class="project-outcome">20 of 20 seeded errors caught on the development sets and 5 of 5 on a pre-registered holdout, with no wrong comments. Rules alone caught the same errors but issued 7 wrong comments; the model step is what removes them. All sets are synthetic, so real submittal packages are still unproven.</p>
+                        <p class="project-outcome">Version 2 benchmark: 40 synthetic spec compliance pairs with 113 planted errors, split before any run, with the pass bar set in advance (recall 0.90 or higher, wrong comment rate 0.05 or lower). Claude Sonnet is the only engine that passes on both splits: 84 of 84 on dev with 1 wrong comment, and 28 of 29 on the holdout with none. Claude Haiku cleared the holdout but failed dev. The local model fails by a wide margin (17 of 29 on the holdout, with most of its comments wrong), and rules alone catch 10 of 29. Limits: every package is synthetic in a fixed layout, one author wrote the generator, the prompts and the scorer, and the holdout is small, so no score here carries over to real submittals without a test on real packages.</p>
                         <div class="project-tags">
                             <span class="tag tag-accent">Python</span>
                             <span class="tag tag-accent">LangGraph</span>
                             <span class="tag tag-accent">Ollama</span>
+                            <span class="tag tag-accent">Claude</span>
                             <span class="tag tag-accent">Local LLM</span>
                             <span class="tag tag-accent">Submittal Review</span>
                         </div>
@@ -773,12 +771,13 @@
                             </div>
                         </div>
                         <h3 class="project-title">Hyperbolic</h3>
-                        <p class="project-desc">An AI supervisor that runs a simulated three-building district in CityLearn and tries to beat the no-control reference on cost, emissions, and comfort. Every simulated hour a language model picks one action per device, a deterministic safety envelope checks it against hard limits, and only what survives is applied. Every decision is logged and replays exactly. Simulator only, with no connection to any real building.</p>
-                        <p class="project-outcome">One summer month, scored by CityLearn's own KPIs: cost down 7.5%, emissions down 3.5%, and uncomfortable occupied hours cut from 17.1% to 9.4%, for $0.46 in model calls.</p>
+                        <p class="project-desc">Claude makes the hourly supervisory calls on cooling, batteries and hot water for a simulated district in CityLearn, and a deterministic safety envelope checks every move before it reaches a building. Every decision is logged and replays exactly, and every result is scored by CityLearn's own KPIs. Simulator only, with no connection to any real building.</p>
+                        <p class="project-outcome">Sealed holdout, scored once, on three summer months and three buildings nothing was tuned on: cost down 7.7%, emissions down 4.6%, peak down 11.0%, and uncomfortable occupied time cut from 12.9% to 2.8% against the no control baseline. Claude Haiku matched its own scripted strategy without beating it. On the tuning month, Haiku with the rules computed in code cut cost 8.0%, while Sonnet and Opus with no rules cut 5.4% and 6.1%. On a second testbed, a data hall with scripted faults, Opus running blind lost to a fixed setpoint: 10.6% more energy, and all four faults handled worse.</p>
                         <div class="project-tags">
                             <span class="tag tag-accent">Python</span>
                             <span class="tag tag-accent">CityLearn</span>
-                            <span class="tag tag-accent">LLM</span>
+                            <span class="tag tag-accent">SustainDC</span>
+                            <span class="tag tag-accent">Claude</span>
                             <span class="tag tag-accent">Supervisory Control</span>
                             <span class="tag tag-accent">HVAC</span>
                         </div>
@@ -1061,6 +1060,29 @@
                             <span class="tag">UHF RFID</span>
                             <span class="tag">Impinj R420</span>
                             <span class="tag">LMR-400</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="project-card-inner">
+                        <div class="project-meta">
+                            <i class="fas fa-user-tie project-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/AddisonTech/Alfred" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Alfred</h3>
+                        <p class="project-desc">A personal AI assistant with memory you own, built to run on Claude or GPT. It is two repos: a public one that holds how the assistant works (its rules, personality and memory format) and a private one that holds what it knows. Both are plain text, so either model can pick up the same assistant. Nothing runs in the background, daily logs save on their own, and permanent memory waits for a yes.</p>
+                        <p class="project-outcome">Every memory records where it came from and when. A privacy check blocks any commit or push that would carry personal files or names into the public repo.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Claude</span>
+                            <span class="tag">GPT</span>
+                            <span class="tag">Git Hooks</span>
+                            <span class="tag">Agent Memory</span>
                         </div>
                     </div>
                 </div>
@@ -1541,13 +1563,6 @@
                         <div>
                             <span class="contact-item-label">My software studio</span>
                             <span class="contact-item-value">Sixophor Software</span>
-                        </div>
-                    </a>
-                    <a href="tel:8649416314" class="contact-item">
-                        <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
-                        <div>
-                            <span class="contact-item-label">Phone</span>
-                            <span class="contact-item-value">864-941-6314</span>
                         </div>
                     </a>
                     <a href="mailto:addisontechdev@gmail.com" class="contact-item">
