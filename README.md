@@ -10,7 +10,7 @@ Built to showcase real shipped projects, technical credentials, and the dual-tra
 
 ## What's on the site
 
-- Featured projects: the BMS Alarm Triage Agent and the Controls Submittal Review Agent, then professional tooling, Hyperbolic, Smith_Agentic, the OT data plane (ot-stack, Iris, Clio, Hermes, Mnemosyne), ModBridge, Power Dashboard, and the RFID race timing system, with case studies and interactive demos for several of them
+- Featured projects: the BMS Alarm Triage Agent and the Controls Submittal Review Agent, then professional tooling, Hyperbolic, Smith_Agentic, the OT data plane (ot_stack, Iris, Clio, Hermes, Mnemosyne), ModBridge, Power Dashboard, and the RFID race timing system, with case studies and interactive demos for several of them
 - Certifications from Inductive Automation (Ignition Gold and Core), NVIDIA Deep Learning Institute, Anthropic, freeCodeCamp, and Coursera, plus Mordor Intelligence expert panel recognition
 - Work and education timeline covering STACK Infrastructure, prior roles at Mantis Innovation, Daedalus Industrial, Vertiv, and AIRSYS, and current studies at ECPI
 - Blog with technical, engineering, and personal writing
